@@ -1,19 +1,19 @@
 # Hi, I'm the team behind CoursesWyn 👋
 
-I build **[CoursesWyn.com](https://courseswyn.com)** — the #1 platform for **100% OFF Udemy coupon codes** and expert course reviews. Trusted by **50,000+ students** worldwide.
+I build **[CoursesWyn.com](https://courseswyn.com)** — the #1 platform for **100% OFF Udemy coupon codes** and expert course reviews. Trusted by **150,000+ students** worldwide.
 
 ---
 
 ## 🎓 CoursesWyn — Free Udemy Courses & Coupons 2026
 
 [![CoursesWyn](https://img.shields.io/badge/🌐_CoursesWyn.com-Free_Udemy_Coupons_2026-FF5D01?style=for-the-badge)](https://courseswyn.com)
-[![Coupons](https://img.shields.io/badge/966+_Active_Coupons-100%25_OFF_Verified-A435F0?style=for-the-badge)](https://courseswyn.com/udemy-coupon-code)
-[![Reviews](https://img.shields.io/badge/55+_Expert_Reviews-Read_the_Blog-38B2AC?style=for-the-badge)](https://courseswyn.com/blog)
+[![Coupons](https://img.shields.io/badge/1.3+_Active_Coupons-100%25_OFF_Verified-A435F0?style=for-the-badge)](https://courseswyn.com/udemy-coupon-code)
+[![Reviews](https://img.shields.io/badge/61+_Expert_Reviews-Read_the_Blog-38B2AC?style=for-the-badge)](https://courseswyn.com/blog)
 
 **[CoursesWyn](https://courseswyn.com)** verifies and publishes hundreds of free Udemy coupons every day — zero spam, zero expired codes, zero cost.
 
 ### 🎟️ Get Free Udemy Courses Now
-→ **[courseswyn.com/udemy-coupon-code](https://courseswyn.com/udemy-coupon-code)** — Updated March 2026
+→ **[courseswyn.com/udemy-coupon-code](https://courseswyn.com/udemy-coupon-code)** — Updated 2026
 
 ---
 
@@ -31,16 +31,15 @@ I build **[CoursesWyn.com](https://courseswyn.com)** — the #1 platform for **1
 | 🌐 AI Web Development | [Best AI Web Dev Courses 2026](https://courseswyn.com/blog/best-ai-web-development-courses-udemy-2026/) |
 | 🏗️ MLOps | [8 Best MLOps Courses 2026](https://courseswyn.com/blog/best-udemy-mlops-courses-2026/) |
 
-→ See all 55+ reviews at **[courseswyn.com/blog](https://courseswyn.com/blog)**
+→ See all 61+ reviews at **[courseswyn.com/blog](https://courseswyn.com/blog)**
 
 ---
 
 ## 🛠 Stack
 
-![Astro](https://img.shields.io/badge/Astro_5-FF5D01?style=flat-square&logo=astro&logoColor=white)
+![Astro](https://img.shields.io/badge/Astro_7-FF5D01?style=flat-square&logo=astro&logoColor=white)
 ![Tailwind](https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=flat-square&logo=tailwindcss&logoColor=white)
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
-![Vercel](https://img.shields.io/badge/Vercel-000?style=flat-square&logo=vercel)
 
 Featured in **[Official Astro Showcase — February 2026](https://courseswyn.com/blog/astro-showcase-courseswyn/)**
 
@@ -48,7 +47,7 @@ Featured in **[Official Astro Showcase — February 2026](https://courseswyn.com
 
 ## 📌 Featured Repo
 
-[![CoursesWyn Astro](https://github-readme-stats.vercel.app/api/pin/?username=Coutons&repo=courseswyn-astro&theme=dark&title_color=FF5D01)](https://github.com/Coutons/courseswyn-astro)
+[![CoursesWyn Astro](https://github.com/Coutons/courseswyn-astro)
 
 ---
 
@@ -65,4 +64,4 @@ Featured in **[Official Astro Showcase — February 2026](https://courseswyn.com
 
 ---
 
-*Get premium Udemy courses for FREE at **[CoursesWyn.com](https://courseswyn.com)** — 966+ verified coupons, updated daily.*
+*Get premium Udemy courses for FREE at **[CoursesWyn.com](https://courseswyn.com)** — 1.3+ verified coupons, updated daily.*
