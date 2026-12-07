@@ -1,6 +1,6 @@
 # Hi, I'm Andrew Derek 👋
 
-I maintain **[CoursesWyn.com](https://courseswyn.com)** — a verified Udemy coupon directory, exam-voucher resource, and course-review publication. Built from our own catalogue: **1,536 deals**, **38 exam vouchers**, **74 in-depth guides**, checked and refreshed daily.
+I maintain **[CoursesWyn.com](https://courseswyn.com)** — a verified Udemy coupon directory, exam-voucher resource, and course-review publication. Built from our own catalogue: a verified deal feed, five exam-voucher pages, and in-depth course guides, checked and refreshed daily. Live counts are on the site itself.
 
 - 🌐 Site: [courseswyn.com](https://courseswyn.com)
 - 📖 About: [courseswyn.com/about](https://courseswyn.com/about)
@@ -16,10 +16,9 @@ I maintain **[CoursesWyn.com](https://courseswyn.com)** — a verified Udemy cou
 
 | Metric | Value |
 | --- | --- |
-| Deals in catalogue | 1,536 |
-| Categories | 12 |
-| Topics / subcategories | 407 |
-| Instructor profiles | 337 |
+| Deals in catalogue | See the [live counter](https://courseswyn.com/udemy-coupon-code) |
+| Categories & topics | Browse [categories](https://courseswyn.com/categories) and [topics](https://courseswyn.com/topics) |
+| Instructor profiles | See the [instructor leaderboard](https://courseswyn.com/instructors) |
 | Verification | Codes tested before publishing; expired deals purged within 4 hours |
 
 - [All coupon codes](https://courseswyn.com/udemy-coupon-code) — searchable, filterable, paginated
@@ -29,21 +28,21 @@ I maintain **[CoursesWyn.com](https://courseswyn.com)** — a verified Udemy cou
 
 ### 🎓 Exam voucher guides
 
-Five dedicated voucher pages covering **38 vouchers** across four providers:
+Five dedicated voucher pages covering CompTIA, AWS, Microsoft and Linux Foundation exams:
 
-| Provider | Vouchers | Page |
-| --- | ---: | --- |
-| CompTIA | 15 | [CompTIA exam vouchers](https://courseswyn.com/udemy-comptia-exam-vouchers/) |
-| AWS | 12 | [AWS exam vouchers](https://courseswyn.com/udemy-aws-exam-vouchers/) |
-| Microsoft | 8 | [Microsoft exam vouchers](https://courseswyn.com/udemy-microsoft-exam-vouchers/) |
-| Linux Foundation | 3 | [Linux exam vouchers](https://courseswyn.com/udemy-linux-exam-vouchers/) |
-| All providers | 38 | [Certification voucher hub](https://courseswyn.com/udemy-certification-vouchers/) |
+| Provider | Page |
+| --- | --- |
+| CompTIA | [CompTIA exam vouchers](https://courseswyn.com/udemy-comptia-exam-vouchers/) |
+| AWS | [AWS exam vouchers](https://courseswyn.com/udemy-aws-exam-vouchers/) |
+| Microsoft | [Microsoft exam vouchers](https://courseswyn.com/udemy-microsoft-exam-vouchers/) |
+| Linux Foundation | [Linux exam vouchers](https://courseswyn.com/udemy-linux-exam-vouchers/) |
+| All providers | [Certification voucher hub](https://courseswyn.com/udemy-certification-vouchers/) |
 
 Each page covers pricing, reseller vs second-chance vouchers, discount routes, redemption steps, and FAQs — plus links to the matching prep courses.
 
 ### 📚 Course reviews & buying guides
 
-**74 long-form guides**, each built from live catalogue data — ratings, enrolments, lesson hours and coupon prices — with exam facts cross-checked against official sources such as Microsoft Learn and CompTIA.
+Long-form guides, each built from live catalogue data — ratings, enrolments, lesson hours and coupon prices — with exam facts cross-checked against official sources such as Microsoft Learn and CompTIA. See the [live article count](https://courseswyn.com/blog).
 
 | Topic | Guide |
 | --- | --- |
@@ -55,7 +54,7 @@ Each page covers pricing, reseller vs second-chance vouchers, discount routes, r
 | Excel | [Best Excel Courses](https://courseswyn.com/blog/best-excel-courses-on-udemy/) |
 | AI engineering | [Best AI Engineer Courses](https://courseswyn.com/blog/best-ai-engineer-courses-udemy-2026/) |
 
-[See all 74 guides →](https://courseswyn.com/blog)
+[See all guides →](https://courseswyn.com/blog)
 
 ### 🧭 How-to, policy & comparison pages
 
@@ -83,8 +82,8 @@ Each page covers pricing, reseller vs second-chance vouchers, discount routes, r
 ![Astro](https://img.shields.io/badge/Astro_7-FF5D01?logo=astro) ![React](https://img.shields.io/badge/React_19-61DAFB?logo=react) ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?logo=typescript) ![Schema.org](https://img.shields.io/badge/Schema.org-LD%2BJSON-0F9D58) ![sharp](https://img.shields.io/badge/sharp-OG_images-8A2BE2)
 
 - Static-first Astro build with React islands, MDX content collection, and Fuse.js client-side search.
-- ~3,000 generated pages from `src/data/coupons.json`, plus voucher, category, topic, instructor and blog routes.
-- 88 generated OG cards (1200×630 + 600px variants) via the local `scripts/generate-og.mjs` tool.
+- Thousands of generated pages from `src/data/coupons.json`, plus voucher, category, topic, instructor and blog routes.
+- Generated OG cards (1200×630 + 600px variants) via the local `scripts/generate-og.mjs` tool.
 - Structured data (`Organization`, `ItemList`, `FAQPage`, `BreadcrumbList`) on every relevant page.
 - Deployment via GitHub Actions on push to `main`.
 
