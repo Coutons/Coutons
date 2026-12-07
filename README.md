@@ -1,67 +1,40 @@
-# Hi, I'm the team behind CoursesWyn 👋
+# Hi, I'm Andrew Derek 👋
 
-I build **[CoursesWyn.com](https://courseswyn.com)** — the #1 platform for **100% OFF Udemy coupon codes** and expert course reviews. Trusted by **150,000+ students** worldwide.
+I maintain **[CoursesWyn.com](https://courseswyn.com)** — 1,536 verified Udemy coupon codes checked daily, plus 74 in-depth course reviews and buying guides.
 
----
-
-## 🎓 CoursesWyn — Free Udemy Courses & Coupons 2026
-
-[![CoursesWyn](https://img.shields.io/badge/🌐_CoursesWyn.com-Free_Udemy_Coupons_2026-FF5D01?style=for-the-badge)](https://courseswyn.com)
-[![Coupons](https://img.shields.io/badge/1.3+_Active_Coupons-100%25_OFF_Verified-A435F0?style=for-the-badge)](https://courseswyn.com/udemy-coupon-code)
-[![Reviews](https://img.shields.io/badge/61+_Expert_Reviews-Read_the_Blog-38B2AC?style=for-the-badge)](https://courseswyn.com/blog)
-
-**[CoursesWyn](https://courseswyn.com)** verifies and publishes hundreds of free Udemy coupons every day — zero spam, zero expired codes, zero cost.
-
-### 🎟️ Get Free Udemy Courses Now
-→ **[courseswyn.com/udemy-coupon-code](https://courseswyn.com/udemy-coupon-code)** — Updated 2026
+- 🌐 Site: [courseswyn.com](https://courseswyn.com)
+- 📖 About: [courseswyn.com/about](https://courseswyn.com/about)
+- ✅ How we test coupons: [courseswyn.com/how-we-test-and-verify-udemy-coupons](https://courseswyn.com/how-we-test-and-verify-udemy-coupons)
+- ✉️ Corrections: [courseswyn.com/contact](https://courseswyn.com/contact)
+- 💻 Code: [Coutons/courseswyn-astro](https://github.com/Coutons/courseswyn-astro)
 
 ---
 
-## 📚 Latest Course Reviews
+## What I do
 
-| Topic | Review |
-|---|---|
-| 🤖 AI & Machine Learning | [Top 10 AI Courses on Udemy 2026](https://courseswyn.com/blog/top-ai-and-machine-learning-courses-on-udemy-2026/) |
-| 🧑‍💻 AI Engineer — LLM, RAG | [Best AI Engineer Courses 2026](https://courseswyn.com/blog/best-ai-engineer-courses-udemy-2026/) |
-| ⚡ Cursor AI & Vibe Coding | [7 Best Cursor AI Courses 2026](https://courseswyn.com/blog/best-cursor-ai-courses-udemy/) |
-| 🔗 LangChain & LangGraph | [Top LangChain Courses — RAG & Agents](https://courseswyn.com/blog/best-langchain-langgraph-courses-udemy-2026-rag-agents-production/) |
-| 🤝 CrewAI & AutoGen | [Best CrewAI Courses 2026](https://courseswyn.com/blog/best-crewai-courses-udemy-2026/) |
-| 🔄 n8n Automation | [Top 10 n8n Courses 2026](https://courseswyn.com/blog/top-10-best-n8n-courses-udemy-2026/) |
-| 🧠 Ollama & Local AI | [Best Local LLM Courses 2026](https://courseswyn.com/blog/best-ollama-local-ai-udemy-2026/) |
-| 🌐 AI Web Development | [Best AI Web Dev Courses 2026](https://courseswyn.com/blog/best-ai-web-development-courses-udemy-2026/) |
-| 🏗️ MLOps | [8 Best MLOps Courses 2026](https://courseswyn.com/blog/best-udemy-mlops-courses-2026/) |
+- **Verify coupons daily** — every code is tested before publishing, and expired deals are purged within four hours.
+- **Write data-backed reviews** — ratings, enrolments, lesson hours and live coupon prices come from our own catalogue, not from memory.
+- **Cross-check exam facts** — certification guides are checked against official sources such as Microsoft Learn and CompTIA.
+- **Maintain the site** — Astro 7 + React 19, static-first, with structured data on every page.
 
-→ See all 61+ reviews at **[courseswyn.com/blog](https://courseswyn.com/blog)**
+## Recent guides
 
----
+| Topic | Guide |
+| --- | --- |
+| Power BI / PL-300 | [Best Power BI Course on Udemy](https://courseswyn.com/blog/best-power-bi-course-on-udemy/) |
+| CompTIA Security+ | [Best Security+ Courses & SY0-801 Guide](https://courseswyn.com/blog/comptia-security-plus-certification-guide/) |
+| Data science | [Best Data Science Courses on Udemy](https://courseswyn.com/blog/best-data-science-courses-udemy/) |
+| SQL | [Best SQL Courses on Udemy](https://courseswyn.com/blog/best-sql-courses-2026/) |
+| Excel | [Best Excel Courses on Udemy](https://courseswyn.com/blog/best-excel-courses-on-udemy/) |
 
-## 🛠 Stack
+[See all 74 reviews →](https://courseswyn.com/blog)
 
-![Astro](https://img.shields.io/badge/Astro_7-FF5D01?style=flat-square&logo=astro&logoColor=white)
-![Tailwind](https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=flat-square&logo=tailwindcss&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+## Stack
 
-Featured in **[Official Astro Showcase — February 2026](https://courseswyn.com/blog/astro-showcase-courseswyn/)**
+![Astro](https://img.shields.io/badge/Astro_7-FF5D01?logo=astro) ![React](https://img.shields.io/badge/React_19-61DAFB?logo=react) ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?logo=typescript) ![Schema.org](https://img.shields.io/badge/Schema.org-LD%2BJSON-0F9D58)
 
----
-
-## 📌 Featured Repo
-
-[![CoursesWyn Astro](https://github.com/Coutons/courseswyn-astro)
+Featured in the [Official Astro Showcase](https://courseswyn.com/blog/astro-showcase-courseswyn/).
 
 ---
 
-## 🌐 CoursesWyn Links
-
-| | |
-|---|---|
-| 🏠 Home | [courseswyn.com](https://courseswyn.com) |
-| 🎟️ Free Coupons | [courseswyn.com/udemy-coupon-code](https://courseswyn.com/udemy-coupon-code) |
-| 📚 Blog & Reviews | [courseswyn.com/blog](https://courseswyn.com/blog) |
-| 📂 All Categories | [courseswyn.com/categories](https://courseswyn.com/categories) |
-| 📖 Coupon Guide | [courseswyn.com/udemy-coupons-guide](https://courseswyn.com/udemy-coupons-guide) |
-| ❓ How to Redeem | [courseswyn.com/how-to-redeem-coupon](https://courseswyn.com/how-to-redeem-coupon) |
-
----
-
-*Get premium Udemy courses for FREE at **[CoursesWyn.com](https://courseswyn.com)** — 1.3+ verified coupons, updated daily.*
+**Note:** the CoursesWyn codebase is proprietary, not open source. It is public for viewing and transparency only — see [LICENSE](https://github.com/Coutons/courseswyn-astro/blob/main/LICENSE).
